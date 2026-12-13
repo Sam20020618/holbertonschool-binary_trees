@@ -4,7 +4,7 @@
  * binary_tree_is_root - Check if a node is a root
  * @node: The node pointer of a tree
  *
- * Return: 1 if it a leaf otherwise 0
+ * Return: 1 if it a root otherwise 0
  */
 
 int binary_tree_is_root(const binary_tree_t *node)
