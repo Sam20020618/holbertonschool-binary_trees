@@ -1,3 +1,5 @@
+#include "binary_trees.h"
+
 /**
  * binary_tree_insert_left - Makes a binary tree node to the left
  * @parent: The pointer to the parent of node
