@@ -1,7 +1,7 @@
-include "binary_trees.h"
+#include "binary_trees.h"
 
 /**
- * binary_tree_height - Print the depth of the tree
+ * binary_tree_depth - Print the depth of the tree
  * @tree: The binary tree
  *
  * Return: Nothing
