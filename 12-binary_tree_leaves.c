@@ -1,0 +1,29 @@
+#include "binary_trees.h"
+
+/**
+ * binary_tree_size - Print the amount of leaf
+ * @tree: The binary tree
+ *
+ * Return: Nothing
+  */
+
+size_t binary_tree_leaves(const binary_tree_t *tree)
+{
+size_t count;
+count = 1;
+
+if (tree == NULL)
+{
+return (0);
+}
+if (tree->left != NULL)
+{
+count++;
+}
+if (tree->right != NULL)
+{
+count++;
+}
+
+return (count);
+}
