@@ -3,7 +3,7 @@
 /**
  * binary_tree_preorder - Print the tree using pre-order traversal
  * @tree: The binary tree
- * @func: The function 
+ * @func: The function
  *
  * Return: Nothing
  */
