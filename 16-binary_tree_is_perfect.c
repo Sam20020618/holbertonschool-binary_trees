@@ -1,28 +1,39 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_is_full - Print if a tree is full
+ * binary_tree_height - Print the height of the tree
  * @tree: The binary tree
  *
- * Return: 1 if full else 0
-  */
+ * Return: left or right
+ */
 
-int binary_tree_is_full(const binary_tree_t *tree)
+size_t binary_tree_height(const binary_tree_t *tree)
 {
+size_t left;
+size_t right;
+left = 0;
+right = 0;
 if (tree == NULL)
 {
 return (0);
 }
-if (tree->left == NULL && tree->right == NULL)
+if (tree->left != NULL)
 {
-return (1);
+left = 1 + binary_tree_height(tree->left);
 }
-if (tree->left != NULL && tree->right != NULL)
+if (tree->right != NULL)
 {
-return (binary_tree_is_full(tree->left) &&
-binary_tree_is_full(tree->right));
+right = 1 + binary_tree_height(tree->right);
 }
-return (0);
+
+if (left > right)
+{
+return (left);
+}
+else
+{
+return (right);
+}
 }
 
 /**
@@ -34,11 +45,28 @@ return (0);
 
 int binary_tree_is_perfect(const binary_tree_t *tree)
 {
-int check;
+int left;
+int right;
+left = 0;
+right = 0;
 if (tree == NULL)
 {
 return (0);
 }
-check = binary_tree_is_full(tree);
-return (check);
+if (tree->left == NULL && tree->right == NULL)
+{
+return (1);
+}
+if (tree->left == NULL || tree->right == NULL)
+{
+return (0);
+}
+left = 1 + binary_tree_height(tree->left);
+right = 1 + binary_tree_height(tree->right);
+if (left != right)
+{
+return (0);
+}
+return (binary_tree_is_perfect(tree->left) &&
+binary_tree_is_perfect(tree->right));
 }
