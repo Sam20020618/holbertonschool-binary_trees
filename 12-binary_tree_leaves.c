@@ -10,7 +10,7 @@
 size_t binary_tree_leaves(const binary_tree_t *tree)
 {
 size_t count;
-count = 0;
+count = 1;
 
 if (tree == NULL)
 {
