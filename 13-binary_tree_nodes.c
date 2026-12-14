@@ -20,8 +20,8 @@ if (tree->left != NULL || tree->right != NULL)
 {
 count++;
 }
-count += binary_tree_leaves(tree->left);
-count += binary_tree_leaves(tree->right);
+count += binary_tree_nodes(tree->left);
+count += binary_tree_nodes(tree->right);
 
 return (count);
 }
