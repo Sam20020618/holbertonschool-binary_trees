@@ -25,8 +25,8 @@ return (check + 1);
 }
 if (check >= 1)
 {
-return (1);
-}
 return (0);
+}
+return (1);
 
 }
