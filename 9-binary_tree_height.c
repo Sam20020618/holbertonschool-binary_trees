@@ -15,5 +15,6 @@ if (tree->left == NULL && tree->right)
 return (0);
 }
 binary_tree_height(tree->left);
-return (count++);
+count++;
+return (count);
 }
