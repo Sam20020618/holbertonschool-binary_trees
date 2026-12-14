@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_size - Print the amount of leaf
+ * binary_tree_leaves - Print the amount of leaf
  * @tree: The binary tree
  *
  * Return: Nothing
