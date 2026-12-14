@@ -9,24 +9,18 @@
 
 int binary_tree_is_full(const binary_tree_t *tree)
 {
-int check;
-check = 0;
 if (tree == NULL)
 {
 return (0);
 }
-if (tree->left != NULL && tree->right == NULL)
+if (tree->left == NULL && tree->right == NULL)
 {
-return (check + 1);
-}
-if (tree->left == NULL && tree->right != NULL)
-{
-return (check + 1);
-}
-if (check >= 1)
-{
-return (0);
-}
 return (1);
-
+}
+if (tree->left != NULL && tree->right != NULL)
+{
+return (binary_tree_is_full(tree->left) && 
+        binary_tree_is_full(tree->right));
+}
+return (0);
 }
