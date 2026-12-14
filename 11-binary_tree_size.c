@@ -18,11 +18,11 @@ return (0);
 }
 if (tree->left != NULL)
 {
-count += 1 + binary_tree_size(tree->left);
+count += binary_tree_size(tree->left);
 }
 if (tree->right != NULL)
 {
-count += 1 + binary_tree_size(tree->right);
+count += binary_tree_size(tree->right);
 }
 
 return (count);
