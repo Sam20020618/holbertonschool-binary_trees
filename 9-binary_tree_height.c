@@ -9,12 +9,29 @@
 
 size_t binary_tree_height(const binary_tree_t *tree)
 {
-size_t count;
-count = 0;
-while (tree->left != NULL && tree->right != NULL)
+size_t left;
+size_t right;
+left = 0;
+right = 0;
+if (tree == NULL)
 {
-count++;
-tree = tree->left;
+return (0);
 }
-return (count);
+if (tree->left != NULL)
+{
+left = 1 + binary_tree_height(tree->left);
+}
+if (tree->right != NULL)
+{
+right = 1 + binary_tree_height(tree->right);
+}
+
+if (left > right)
+{
+return (left);
+}
+else
+{
+return (right);
+}
 }
